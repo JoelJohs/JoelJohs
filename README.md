@@ -36,7 +36,7 @@ I don't really know how to talk about myself, I only know how to say that I like
 ## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="24px" alt="code icon"> A more technical "About me"
 
 <details>
-  <summary>👨‍💻 <b>Click para ver mis especificaciones técnicas (Modo Developer)</b></summary>
+  <summary>👨‍💻 <b>Click to see my technical specifications (Developer Mode)</b></summary>
 
   ```javascript
   const aboutJoel = {
@@ -120,7 +120,7 @@ I don't really know how to talk about myself, I only know how to say that I like
 
 <a href="mailto:jojohersa21@gmail.com"><img src="https://img.shields.io/badge/Email-jojohersa21@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" /></a>
 <a href="https://www.linkedin.com/in/joel-johs"><img src="https://img.shields.io/badge/LinkedIn-Joel%20Hernández-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" /></a>
-<a href="https://joeljohs-portfolio-v3.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-joeljohs.dev-00e5ff?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" /></a>
+<a href="https://joeljohs.github.io/jojo_os_portfolio/"><img src="https://img.shields.io/badge/Portfolio-joeljohs.dev-00e5ff?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" /></a>
 
 **Time zone ⏰**: (GMT-6)
 
@@ -148,28 +148,21 @@ I don't really know how to talk about myself, I only know how to say that I like
 
 ### 🎯 Featured Projects
 
-<table>
-  <tr>
-    <td width="50%">
-      <b>🤖 AI Finance Manager</b><br><br>
-      REST API built with Express and JWT. The system uses the Groq API to analyze transaction history and generate reports in natural language. The AI finds spending patterns and helps make clearer decisions about personal finances. Because we all need help not to gastar everything on tacos. 🌮<br><br>
-      <sub>Express • JWT • Groq API • AI</sub>
-    </td>
-    <td width="50%">
-      <b>✒️ Verba Viva</b><br><br>
-      A personal application for writers who want to reconnect with their creativity through guided exercises, progress tracking, and recommended readings. It combines a passion for writing with technology.<br><br>
-      <sub>React • Node.js • PostgreSQL</sub>
-      <br><br>
-      <em>Project in active development.</em>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" colspan="2">
-      <b>📚 Axolotl Courses</b><br><br>
-      Educational platform in development. More details coming soon.
-    </td>
-  </tr>
-</table>
+**🤖 AI Finance Manager**
+  
+REST API built with Express and JWT. The system uses the Groq API to analyze transaction history and generate reports in natural language. The AI finds spending patterns and helps make clearer decisions about personal finances. Because we all need help not to spend everything on tacos. 🌮
+
+<sub>Express • JWT • Groq API • AI</sub>
+
+---
+
+### ⏭️ Up Next
+
+**✒️ Verba Viva**
+
+A personal application for writers who want to reconnect with their creativity through guided exercises, progress tracking, and recommended readings. It combines a passion for writing with technology.
+
+<sub>React • Node.js • PostgreSQL</sub>
 
 ---
 
