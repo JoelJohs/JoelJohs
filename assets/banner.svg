@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 314" width="1400" height="314">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@900&amp;family=Share+Tech+Mono&amp;family=IBM+Plex+Mono:wght@600&amp;display=swap');
+    </style>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d0d14"/>
+      <stop offset="100%" stop-color="#0a0a10"/>
+    </linearGradient>
+    <radialGradient id="glowCenter" cx="50%" cy="45%" r="38%">
+      <stop offset="0%"   stop-color="#b400ff" stop-opacity=".18"/>
+      <stop offset="100%" stop-color="#b400ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="divGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#c840f8" stop-opacity="0"/>
+      <stop offset="20%"  stop-color="#c840f8" stop-opacity=".4"/>
+      <stop offset="80%"  stop-color="#00e5ff" stop-opacity=".4"/>
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="nameGlow" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3" result="blur1"/>
+      <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="blur2"/>
+      <feMerge>
+        <feMergeNode in="blur2"/>
+        <feMergeNode in="blur1"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="dotGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(100,100,200,0.07)" stroke-width="1"/>
+    </pattern>
+    <clipPath id="bannerClip">
+      <rect width="1400" height="314"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bannerClip)">
+    <rect width="1400" height="314" fill="url(#bgGrad)"/>
+    <rect width="1400" height="314" fill="url(#glowCenter)"/>
+    <rect width="1400" height="314" fill="url(#grid)"/>
+    <rect width="1400" height="314" fill="none" stroke="#1e1e2e" stroke-width="1"/>
+
+    <!-- STATUS PILL -->
+    <rect x="1258" y="16" width="124" height="22" fill="none" stroke="#c840f8" stroke-width="1"/>
+    <circle cx="1271" cy="27" r="3.5" fill="#c840f8" filter="url(#dotGlow)">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="1280" y="31.5"
+      font-family="'Share Tech Mono', monospace"
+      font-size="10"
+      fill="#c840f8"
+      letter-spacing="2.2">SYSTEM ONLINE</text>
+
+    <!-- NAME – shadow layers -->
+    <text x="55" y="158"
+      font-family="'Orbitron', sans-serif"
+      font-weight="900"
+      font-size="72"
+      letter-spacing="1.5"
+      fill="#5c007a"
+      transform="translate(3,3)">JOEL HERNÁNDEZ</text>
+    <text x="55" y="158"
+      font-family="'Orbitron', sans-serif"
+      font-weight="900"
+      font-size="72"
+      letter-spacing="1.5"
+      fill="#9b00d4"
+      transform="translate(2,2)">JOEL HERNÁNDEZ</text>
+    <text x="55" y="158"
+      font-family="'Orbitron', sans-serif"
+      font-weight="900"
+      font-size="72"
+      letter-spacing="1.5"
+      fill="#dd80ff"
+      filter="url(#nameGlow)"
+      opacity=".6">JOEL HERNÁNDEZ</text>
+    <text x="55" y="158"
+      font-family="'Orbitron', sans-serif"
+      font-weight="900"
+      font-size="72"
+      letter-spacing="1.5"
+      fill="#ffffff">JOEL HERNÁNDEZ</text>
+
+    <!-- SUBTITLE -->
+    <text x="55" y="183"
+      font-family="'IBM Plex Mono', monospace"
+      font-weight="600"
+      font-size="15"
+      letter-spacing="1.8"
+      fill="#c840f8">&gt;_</text>
+    <text x="86" y="183"
+      font-family="'IBM Plex Mono', monospace"
+      font-weight="600"
+      font-size="15"
+      letter-spacing="1.8"
+      fill="#00e5ff">Backend // Fullstack Developer</text>
+    <rect x="510" y="169" width="2" height="16" fill="#00e5ff">
+      <animate attributeName="opacity" values="1;1;0;0" dur="1.1s" calcMode="discrete" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- DIVIDER -->
+    <line x1="55" y1="212" x2="1345" y2="212" stroke="url(#divGrad)" stroke-width="1"/>
+
+    <!-- STATS -->
+    <text x="55" y="232"
+      font-family="'Share Tech Mono', monospace"
+      font-size="9"
+      letter-spacing="2.5"
+      fill="#555577">EXP / LEVEL</text>
+    <text x="55" y="253"
+      font-family="'Share Tech Mono', monospace"
+      font-size="15"
+      letter-spacing="1.5"
+      fill="#e0e0ff">2+ YEARS</text>
+
+    <line x1="215" y1="222" x2="215" y2="258" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+
+    <text x="235" y="232"
+      font-family="'Share Tech Mono', monospace"
+      font-size="9"
+      letter-spacing="2.5"
+      fill="#555577">CORE ARCHITECTURE</text>
+    <text x="235" y="253"
+      font-family="'Share Tech Mono', monospace"
+      font-size="15"
+      letter-spacing="1.5"
+      fill="#e0e0ff">NODE . PYTHON . SQL</text>
+
+    <line x1="590" y1="222" x2="590" y2="258" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+
+    <text x="610" y="232"
+      font-family="'Share Tech Mono', monospace"
+      font-size="9"
+      letter-spacing="2.5"
+      fill="#555577">BASE</text>
+    <text x="610" y="253"
+      font-family="'Share Tech Mono', monospace"
+      font-size="15"
+      letter-spacing="1.5"
+      fill="#e0e0ff">MX / REMOTE</text>
+  </g>
+</svg>
