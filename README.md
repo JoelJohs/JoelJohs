@@ -128,15 +128,7 @@ I don't really know how to talk about myself, I only know how to say that I like
 
 ---
 
-<div align="center">
 
-### 🎧 Currently vibing to
-
-<a href="https://open.spotify.com/user/joeljohs">
-  <img src="https://spotify-github-profile.vercel.app/api/view?uid=joeljohs&cover_image=true&theme=default&show_offline=true&background_color=0d1117&bar_color=c840f8&bar_color_cover=true" />
-</a>
-
-</div>
 
 ---
 
