@@ -7,6 +7,9 @@
 <a href="https://www.linkedin.com/in/joel-johs"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-joel--johs-8ab4f8?style=for-the-badge&labelColor=1b1e27" /></a>
 <a href="mailto:jojohersa21@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Write_me-8ab4f8?style=for-the-badge&logo=gmail&logoColor=8ab4f8&labelColor=1b1e27" /></a>
 
+<i>"Today I have more questions than answers, that's why I've come so far in search of clarity, in search of wisdom. My story is but one of thousands and the world will not suffer because it ends prematurely."</i><br/>
+<b>Ezio Auditore</b>
+
 </div>
 
 ## `~/about`
@@ -124,7 +127,5 @@ I can adapt to any situation... I'm basically this:
 <div align="center">
 
 **Thanks for reaching the end. I hope to connect with you soon! 🚀**
-
-<sub><i>"Today I have more questions than answers, that's why I've come so far in search of clarity, in search of wisdom. My story is but one of thousands and the world will not suffer because it ends prematurely." - Ezio Auditore</i></sub>
 
 </div>
